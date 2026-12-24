@@ -1,0 +1,32 @@
+==============================================================================
+          HOUSE PRICE PREDICTION SYSTEM - EVALUATION REPORT
+==============================================================================
+DATA CLEANING AUDIT
+  Raw rows loaded            : 2,426
+  Duplicates removed         : 26
+  Missing critical removed   : 0
+  Domain outliers removed    : 20
+  City-IQR outliers removed  : 1
+  Clean rows retained        : 2,379
+  Missing values imputed (CV): 63 (inside sklearn Pipeline)
+  Train / Test split         : 1,903 / 476 (80/20)
+
+MODEL BENCHMARK (5-Fold CV + Held-Out Test Set)
+Model                     CV R²   Test R²   RMSE (L)   MAE (L)   MAPE %
+------------------------------------------------------------------------------
+Gradient Boosting *      0.9662    0.9641      29.14     19.74    7.67%
+Random Forest            0.9436    0.9432      36.64     24.13    9.50%
+Linear Regression        0.8994    0.8996      48.71     34.40   18.32%
+Ridge Regression         0.8993    0.9002      48.55     34.17   17.99%
+------------------------------------------------------------------------------
+Selected Best Model : Gradient Boosting
+90% Interval Spread : +/- 15.4% (proportional to estimate)
+
+TOP 6 PRICE DRIVERS (Permutation Importance)
+  - area_sqft             : 1.4095
+  - city                  : 0.6421
+  - metro_distance_km     : 0.1107
+  - property_age_years    : 0.0184
+  - furnishing_status     : 0.0132
+  - amenities_score       : 0.0005
+==============================================================================

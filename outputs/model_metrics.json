@@ -1,0 +1,136 @@
+{
+  "audit": {
+    "raw_rows": 2426,
+    "duplicates_removed": 26,
+    "missing_critical_removed": 0,
+    "domain_outliers_removed": 20,
+    "price_outliers_removed": 1,
+    "missing_imputed_in_pipeline": 63,
+    "clean_rows": 2379
+  },
+  "best_model": "Gradient Boosting",
+  "residual_std_lakhs": 29.16,
+  "relative_residual_std": 0.0939,
+  "benchmark": [
+    {
+      "model": "Gradient Boosting",
+      "cv_r2": 0.966218039383473,
+      "cv_rmse": 30.904779705577226,
+      "test_r2": 0.9640631268478285,
+      "test_rmse": 29.13999825518062,
+      "test_mae": 19.743796741278214,
+      "test_mape": 0.07668181872405276
+    },
+    {
+      "model": "Random Forest",
+      "cv_r2": 0.943617622477746,
+      "cv_rmse": 39.91026170363345,
+      "test_r2": 0.9431721779538251,
+      "test_rmse": 36.64374767668648,
+      "test_mae": 24.133988683067674,
+      "test_mape": 0.09501825953225752
+    },
+    {
+      "model": "Linear Regression",
+      "cv_r2": 0.8994101420985375,
+      "cv_rmse": 53.40010110888924,
+      "test_r2": 0.8995680928971199,
+      "test_rmse": 48.714161644995,
+      "test_mae": 34.40384361456055,
+      "test_mape": 0.18321988132589653
+    },
+    {
+      "model": "Ridge Regression",
+      "cv_r2": 0.8993217579661632,
+      "cv_rmse": 53.42509119864543,
+      "test_r2": 0.9002288764456055,
+      "test_rmse": 48.553641748984184,
+      "test_mae": 34.17442623980839,
+      "test_mape": 0.17994836403073403
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "area_sqft",
+      "importance": 1.4094566468346925
+    },
+    {
+      "feature": "city",
+      "importance": 0.6421189499710297
+    },
+    {
+      "feature": "metro_distance_km",
+      "importance": 0.11072155341146783
+    },
+    {
+      "feature": "property_age_years",
+      "importance": 0.018419484928999516
+    },
+    {
+      "feature": "furnishing_status",
+      "importance": 0.013234083331004468
+    },
+    {
+      "feature": "amenities_score",
+      "importance": 0.00047487069942352134
+    },
+    {
+      "feature": "bhk",
+      "importance": 0.000359823142822277
+    },
+    {
+      "feature": "bathrooms",
+      "importance": 0.00029089096096795997
+    },
+    {
+      "feature": "floor_number",
+      "importance": 0.0002654536524588358
+    },
+    {
+      "feature": "total_floors",
+      "importance": 0.00022139602084114696
+    }
+  ],
+  "city_benchmarks": {
+    "Bengaluru": {
+      "median_ppsf": 20582.0,
+      "median_price_lakhs": 241.1,
+      "count": 439
+    },
+    "Chennai": {
+      "median_ppsf": 16903.0,
+      "median_price_lakhs": 194.71,
+      "count": 261
+    },
+    "Delhi": {
+      "median_ppsf": 24186.0,
+      "median_price_lakhs": 282.36,
+      "count": 347
+    },
+    "Hyderabad": {
+      "median_ppsf": 16634.0,
+      "median_price_lakhs": 190.49,
+      "count": 322
+    },
+    "Jaipur": {
+      "median_ppsf": 11212.0,
+      "median_price_lakhs": 116.48,
+      "count": 135
+    },
+    "Kolkata": {
+      "median_ppsf": 12982.0,
+      "median_price_lakhs": 148.2,
+      "count": 177
+    },
+    "Mumbai": {
+      "median_ppsf": 33405.0,
+      "median_price_lakhs": 365.28,
+      "count": 416
+    },
+    "Pune": {
+      "median_ppsf": 17354.0,
+      "median_price_lakhs": 205.44,
+      "count": 282
+    }
+  }
+}
